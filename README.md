@@ -6,7 +6,7 @@ Site-ul cu oferta de globuri. Se publică automat pe GitHub Pages, la https://zo
 
 - `index.html` – pagina (design, coș, trimitere comandă). De obicei nu trebuie modificată.
 - `produse.json` – colecțiile, globurile și prețurile.
-- `poze/` – pozele globurilor și ale cutiilor.
+- `poze/` – pozele globurilor.
 
 ## Cum adaugi un glob
 
@@ -25,7 +25,7 @@ Site-ul cu oferta de globuri. Se publică automat pe GitHub Pages, la https://zo
 
 ## Cum schimbi o poză
 
-Urcă poza nouă cu **alt nume** (ex. `fox-2.png`) și schimbă numele în `produse.json`. Cu un nume nou, browserele clienților nu mai arată poza veche din memorie.
+Urcă poza nouă cu **alt nume** (ex. `fox-2.webp`) și schimbă numele în `produse.json`. Cu un nume nou, browserele clienților nu mai arată poza veche din memorie.
 
 ## Cum schimbi un preț
 

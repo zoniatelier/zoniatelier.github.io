@@ -1,24 +1,4 @@
 {
-  "ambalaje": [
-    {
-      "id": "simpla",
-      "nume": "Cutie kraft simplă",
-      "pretExtra": 0,
-      "poza": "box-simple.webp"
-    },
-    {
-      "id": "decupaj",
-      "nume": "Cutie cu decupaj",
-      "pretExtra": 10,
-      "poza": "box-cutout.webp"
-    },
-    {
-      "id": "decorata",
-      "nume": "Cutie kraft decorată",
-      "pretExtra": 10,
-      "poza": "box-decorated.webp"
-    }
-  ],
   "colectii": [
     {
       "id": "nocturne",

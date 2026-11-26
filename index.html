@@ -144,12 +144,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .about .craft p{margin:0 0 14px}
 .about h2.about-k{font-family:var(--mono);font-weight:400;text-transform:uppercase;letter-spacing:.12em;font-size:12px;line-height:1.5;color:var(--ink-2);margin:0 0 14px}
 .about .big{font-family:var(--sans);font-size:clamp(30px,6vw,48px);line-height:1.08;letter-spacing:-.035em;max-width:20ch;margin:0 0 24px;font-weight:700}
-.packs{display:grid;gap:12px}
-@media (min-width:760px){.packs{grid-template-columns:repeat(3,1fr)}}
-.pack{background:var(--surface);border-radius:16px;padding:12px;display:flex;gap:16px;align-items:center}
-.pack img{width:96px;height:auto;border-radius:8px;flex:none}
-.pack strong{display:block;font-weight:600;font-size:17px}
-.pack .price{font-family:var(--mono);font-weight:400;letter-spacing:0;font-size:14px;color:var(--ink-2)}
 .info{padding:48px 0 8px;display:grid;gap:14px}
 @media (min-width:760px){.info{grid-template-columns:1fr 1fr}}
 .info section{background:var(--surface);border-radius:18px;padding:22px}
@@ -210,22 +204,6 @@ dialog::backdrop{background:rgba(10,12,15,.55)}
 .line .lp{font-weight:600;font-size:15px;text-align:right}
 .field{display:grid;gap:4px;font-size:13px;color:var(--ink-2)}
 .field input,.field select,.field textarea{width:100%;min-height:44px;border:1px solid var(--line);background:var(--surface-2);border-radius:10px;padding:10px 12px;font-size:16px;color:var(--ink)}
-.packpick{border:0;margin:0;padding:0;display:grid;gap:8px;min-width:0}
-.packpick legend{font-size:13px;color:var(--ink-2);padding:0;margin-bottom:6px}
-.popt{display:flex;align-items:center;gap:12px;padding:8px 12px 8px 8px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer;min-height:64px}
-.popt:has(input:checked){border-color:var(--ink);background:var(--surface-2)}
-.popt input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--ink)}
-.popt .pthumb{flex:none;width:48px;height:56px;padding:0;border:0;border-radius:8px;overflow:hidden;background:var(--surface-2);cursor:zoom-in;position:relative}
-.popt .pthumb img{width:100%;height:100%;object-fit:cover;scale:1.08;display:block}
-.popt .pthumb::after{content:"";position:absolute;right:3px;bottom:3px;width:16px;height:16px;border-radius:50%;background:rgba(0,0,0,.55) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='6'/%3E%3Cpath d='m20 20-4-4'/%3E%3C/svg%3E") center/10px no-repeat}
-.popt .ptxt{display:grid;gap:2px;min-width:0;font-size:15px;color:var(--ink);line-height:1.25}
-.popt .ptxt small{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-dialog.pv{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;border-radius:20px;display:none;flex-direction:column}
-dialog.pv[open]{display:flex}
-.pv .lb-top{padding:10px 10px 10px 18px}
-.pv .pv-img{background:var(--surface-2);overflow:hidden;flex:none;line-height:0;text-align:center}
-.pv .pv-img img{display:inline-block;width:100%;height:auto;max-height:70vh;max-height:70dvh;object-fit:contain;scale:1.08;clip-path:inset(3.5%)}
-.pv figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px}
 .check{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--ink);min-height:44px}
 .check input{width:20px;height:20px;accent-color:var(--red)}
 .mini-step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;margin-top:6px}
@@ -307,8 +285,6 @@ dialog.lb[open]{display:flex;flex-direction:column}
       <p>În paralel, designul este gândit, schițat, vectorizat și decupat în vinil cu ajutorul unui cutter plotter. Ulterior, fiecare element este pregătit și aplicat manual pe glob.</p>
       <p>Procesul de finalizare a unui glob poate dura câteva ore pentru fiecare piesă, iar tocmai această atenție acordată detaliilor face ca fiecare glob să fie unic. Astfel, nu există două globuri perfect identice, iar fiecare comandă este realizată individual, cu răbdare și grijă.</p>
     </div>
-    <h3 class="label" style="margin:0 0 12px">Ambalare</h3>
-    <div class="packs" id="packs"></div>
   </section>
 
   <div class="info" id="comenzi">
@@ -406,7 +382,7 @@ dialog.lb[open]{display:flex;flex-direction:column}
       <p>Totalul afișat în coș este estimativ. Dacă un model nu mai este disponibil sau nu poate fi realizat în termenul dorit, te anunțăm și îți propunem o alternativă. Nu ești obligat să o accepți.</p>
 
       <h3>4. Prețuri și plată</h3>
-      <p>Prețurile sunt afișate în lei, pe bucată. Ambalajele și personalizările cu cost suplimentar sunt indicate separat. Plata se face prin transfer bancar, pe baza facturii, după confirmarea comenzii.</p>
+      <p>Prețurile sunt afișate în lei, pe bucată. Personalizările cu cost suplimentar sunt indicate separat. Plata se face prin transfer bancar, pe baza facturii, după confirmarea comenzii.</p>
 
       <h3>5. Realizare, ridicare și livrare</h3>
       <p>Termenul de realizare se confirmă pentru fiecare comandă în parte. Produsele se pot ridica personal din cartierele Borhanci sau Gheorgheni. Alte variante de livrare se stabilesc de comun acord, iar eventualele costuri de transport ți le comunicăm înainte de confirmarea comenzii.</p>
@@ -415,7 +391,7 @@ dialog.lb[open]{display:flex;flex-direction:column}
       <h3>6. Dreptul de retragere</h3>
       <p>Dacă ești consumator și ai primit produsele în urma unei comenzi la distanță (online, telefonic sau prin mesaj), ai dreptul să te retragi din contract în termen de 14 zile de la primirea produselor, fără să precizezi motivul, conform OUG nr. 34/2014.</p>
       <p><b>Excepție:</b> globurile personalizate (cu nume, text personalizat sau realizate după indicațiile tale) nu pot fi returnate pe baza dreptului de retragere, conform art. 16 lit. c) din OUG nr. 34/2014.</p>
-      <p>Pentru a te retrage, anunță-ne în termenul de 14 zile, prin e-mail sau telefon, printr-o declarație clară. Produsele se returnează în cel mult 14 zile de la anunțare, nefolosite și în ambalajul original. Costul returnării este suportat de tine. Îți rambursăm suma plătită în cel mult 14 zile de la primirea declarației de retragere, putând amâna rambursarea până primim produsele înapoi.</p>
+      <p>Pentru a te retrage, anunță-ne în termenul de 14 zile, prin e-mail sau telefon, printr-o declarație clară. Produsele se returnează în cel mult 14 zile de la anunțare, nefolosite și în ambalajul în care le-ai primit. Costul returnării este suportat de tine. Îți rambursăm suma plătită în cel mult 14 zile de la primirea declarației de retragere, putând amâna rambursarea până primim produsele înapoi.</p>
 
       <h3>7. Conformitatea produselor</h3>
       <p>Produsele beneficiază de garanția legală de conformitate prevăzută de OUG nr. 140/2021. Dacă un glob prezintă un defect care nu ține de caracterul handmade descris la punctul 2, contactează-ne și găsim împreună soluția potrivită: înlocuire, reducere de preț sau rambursare.</p>
@@ -435,19 +411,12 @@ dialog.lb[open]{display:flex;flex-direction:column}
   </div>
 </dialog>
 
-<dialog id="pv" class="pv" aria-label="Previzualizare ambalaj">
-  <div class="lb-top"><span class="lb-count">Ambalare</span><button class="x" type="button" data-close aria-label="Închide"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <div class="pv-img"><img id="pvImg" alt=""></div>
-  <figcaption><div><b id="pvName"></b><div class="small" id="pvPrice"></div></div><button class="btn sec" type="button" id="pvPick" style="min-height:44px;padding:0 16px">Alege</button></figcaption>
-</dialog>
-
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 const img = f => 'poze/' + f;
-let PACKS = [], COLS = [];
+let COLS = [];
 fetch('produse.json', {cache:'no-cache'}).then(r => { if(!r.ok) throw 0; return r.json(); }).then(d => {
-  PACKS = d.ambalaje.map(p => ({id:p.id, name:p.nume, extra:p.pretExtra||0, img:p.poza}));
   COLS = d.colectii.map(c => { const big = c.globuri.length > 5; return {
     id:c.id, name:c.nume, kind:c.tip||'', tag:c.descriere||'', price:c.pret,
     note:c.nota, noteExtra:c.notaPret, personal:c.pretPersonalizareNume, custom:!!c.textPersonalizat,
@@ -459,7 +428,7 @@ fetch('produse.json', {cache:'no-cache'}).then(r => { if(!r.ok) throw 0; return 
 function main(){
 const byKey = {};
 COLS.forEach(c => c.items.forEach(([k,n,f]) => { if(k) byKey[k] = {key:k, name:n, col:c, file:f}; }));
-const cart = new Map(); // key -> {qty, pack, named, names, text}
+const cart = new Map(); // key -> {qty, named, names, text}
 const $ = s => document.querySelector(s);
 const lei = n => n.toLocaleString('ro-RO') + ' lei';
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
@@ -503,7 +472,6 @@ $('#cols').innerHTML = COLS.map((c,i) => { const [first,...rest] = c.items; retu
     </div>
   </div>
 </section>`; }).join('');
-$('#packs').innerHTML = PACKS.map(p => `<div class="pack"><img src="${img(p.img)}" alt="${p.name}" loading="lazy"><div><strong>${p.name}</strong><span class="price small">${p.extra ? '+'+p.extra+' lei / bucată' : 'Inclusă în preț'}</span></div></div>`).join('');
 
 function ctlHTML(k){
   const it = cart.get(k);
@@ -511,8 +479,8 @@ function ctlHTML(k){
   return `<span class="step"><button type="button" data-dec="${k}" aria-label="Scade cantitatea">−</button><output aria-live="polite">${it.qty}</output><button type="button" data-inc="${k}" aria-label="Crește cantitatea">+</button></span>`;
 }
 function lineTotal(k){
-  const it = cart.get(k), c = byKey[k].col, p = PACKS.find(x=>x.id===it.pack);
-  return it.qty * (c.price + p.extra + (c.personal && it.named ? c.personal : 0));
+  const it = cart.get(k), c = byKey[k].col;
+  return it.qty * (c.price + (c.personal && it.named ? c.personal : 0));
 }
 function total(){ let t=0,q=0; cart.forEach((it,k)=>{t+=lineTotal(k);q+=it.qty}); return {t,q}; }
 
@@ -527,7 +495,7 @@ function refresh(){
 }
 function setQty(k,d){
   const it = cart.get(k);
-  if(!it){ if(d>0) cart.set(k,{qty:1,pack:'simpla',named:false,names:'',text:''}); }
+  if(!it){ if(d>0) cart.set(k,{qty:1,named:false,names:'',text:''}); }
   else { it.qty += d; if(it.qty<=0) cart.delete(k); }
   refresh(); if($('#cart').open) renderLines();
 }
@@ -541,7 +509,7 @@ function renderLines(){
       <span class="mini-step"><button type="button" data-dec="${k}" aria-label="Scade ${esc(b.name)}">−</button><output>${it.qty}</output><button type="button" data-inc="${k}" aria-label="Crește ${esc(b.name)}">+</button></span></div>
     <div class="lp">${lei(lineTotal(k))}</div>
     <div class="opts">
-      <fieldset class="packpick"><legend>Ambalare</legend>${PACKS.map(p=>`<label class="popt"><input type="radio" name="pack-${k}" value="${p.id}" data-pack="${k}"${p.id===it.pack?' checked':''}><button type="button" class="pthumb" data-pview="${p.id}" aria-label="Vezi ${esc(p.name)}"><img src="${img(p.img)}" alt=""></button><span class="ptxt">${esc(p.name)}<small>${p.extra?'+'+p.extra+' lei / buc.':'Inclusă în preț'}</small></span></label>`).join('')}</fieldset>
+
       ${c.personal ? `<label class="check"><input type="checkbox" data-named="${k}"${it.named?' checked':''}>Personalizare cu nume (+${c.personal} lei/buc.)</label>
         ${it.named?`<label class="field">Nume pe glob${it.qty>1?' (câte unul pentru fiecare)':''}<input data-names="${k}" value="${esc(it.names)}" placeholder="ex. Ana, Matei"></label>`:''}` : ''}
       ${c.custom ? `<label class="field">Textul personalizat (inclus în preț)<input data-text="${k}" value="${esc(it.text)}" placeholder="ex. Pentru cea mai bună mamă"></label>` : ''}
@@ -552,9 +520,8 @@ function renderLines(){
 function message(){
   const L = ['Salut! Aș dori să comand următoarele globuri Zoni Atelier:',''];
   cart.forEach((it,k) => {
-    const b=byKey[k], c=b.col, p=PACKS.find(x=>x.id===it.pack);
+    const b=byKey[k], c=b.col;
     L.push(`• ${it.qty} × ${b.name} (${c.name}) – ${lei(lineTotal(k))}`);
-    L.push(`   Ambalare: ${p.name}`);
     if(c.personal && it.named) L.push(`   Cu nume: ${it.names || 'de stabilit'}`);
     if(c.custom) L.push(`   Text: ${it.text || 'de stabilit'}`);
   });
@@ -585,11 +552,9 @@ document.addEventListener('click', e => {
   else if(d.dec) setQty(d.dec,-1);
   else if(d.zoom){ lbShow(d.zoom); $('#lb').showModal(); }
   else if(d.close!==undefined) t.closest('dialog').close();
-  else if(d.pview){ e.preventDefault(); const p = PACKS.find(x=>x.id===d.pview), pv=$('#pv'); pv.dataset.pack=p.id; pv.dataset.key=t.closest('.packpick').querySelector('input').dataset.pack; $('#pvImg').src=img(p.img); $('#pvImg').alt=p.name; $('#pvName').textContent=p.name; $('#pvPrice').textContent=p.extra?'+'+p.extra+' lei / bucată':'Inclusă în preț'; pv.showModal(); }
 });
 document.addEventListener('change', e => {
   const d = e.target.dataset;
-  if(d.pack){ cart.get(d.pack).pack = e.target.value; renderLines(); refresh(); }
   if(d.named){ cart.get(d.named).named = e.target.checked; renderLines(); refresh(); }
   if(e.target.id==='cDel') links();
 });
@@ -635,13 +600,12 @@ $('#lbStage').addEventListener('touchend', e => {
   const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
   if(Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) lbStep(dx < 0 ? 1 : -1);
 }, {passive:true});
-$('#pvPick').addEventListener('click', () => { const pv=$('#pv'), k=pv.dataset.key; if(cart.has(k)){ cart.get(k).pack = pv.dataset.pack; renderLines(); refresh(); } pv.close(); });
 // termeni și condiții
 function openTerms(sec){ const d = $('#terms'), body = d.querySelector('.terms-body'); if(!d.open) d.showModal(); body.scrollTop = sec ? $('#t-'+sec).offsetTop - body.offsetTop - 8 : 0; }
 document.addEventListener('click', e => { const a = e.target.closest('[data-terms]'); if(!a) return; e.preventDefault(); openTerms(a.dataset.terms); });
 if(location.hash === '#termeni') openTerms();
 addEventListener('hashchange', () => { if(location.hash === '#termeni') openTerms(); });
-['lb','cart','pv','terms'].forEach(id => $('#'+id).addEventListener('click', e => { if(e.target === e.currentTarget) e.currentTarget.close(); }));
+['lb','cart','terms'].forEach(id => $('#'+id).addEventListener('click', e => { if(e.target === e.currentTarget) e.currentTarget.close(); }));
 $('#openCart').addEventListener('click', () => { renderLines(); links(); $('#cart').showModal(); });
 function legacyCopy(s){
   const ta = document.createElement('textarea');
