@@ -1,11 +1,31 @@
 {
+  "ambalaje": [
+    {
+      "id": "simpla",
+      "nume": "Cutie kraft simplă",
+      "pretExtra": 0,
+      "poza": "box-simple.webp"
+    },
+    {
+      "id": "decupaj",
+      "nume": "Cutie cu decupaj",
+      "pretExtra": 10,
+      "poza": "box-cutout.webp"
+    },
+    {
+      "id": "decorata",
+      "nume": "Cutie kraft decorată",
+      "pretExtra": 10,
+      "poza": "box-decorated.webp"
+    }
+  ],
   "colectii": [
     {
       "id": "nocturne",
       "nume": "Nocturne",
       "tip": "Galaxy",
       "descriere": "Un univers în alb și negru.",
-      "pret": 85,
+      "pret": 75,
       "nota": "Tehnica folosită nu permite replicarea exactă: fiecare glob este unicat.",
       "globuri": [
         {
@@ -13,110 +33,16 @@
           "poza": "void.webp"
         },
         {
-          "nume": "Void N",
-          "poza": "void-n.webp"
-        },
-        {
           "nume": "Storm",
           "poza": "storm.webp"
         },
         {
-          "nume": "Cosmic Marble 1",
-          "poza": "cosmic-marble-1.webp"
+          "nume": "Cosmic Marble",
+          "poza": "cosmic-marble.webp"
         },
         {
-          "nume": "Cosmic Marble 2",
-          "poza": "cosmic-marble-2.webp"
-        },
-        {
-          "nume": "Big Bang",
-          "poza": "big-bang.webp"
-        },
-        {
-          "nume": "Constellation",
-          "poza": "constellation.webp"
-        },
-        {
-          "nume": "Midnight Blue",
-          "poza": "midnight-blue.webp"
-        },
-        {
-          "nume": "Night",
-          "poza": "night.webp"
-        },
-        {
-          "nume": "Polaris",
-          "poza": "polaris.webp"
-        }
-      ]
-    },
-    {
-      "id": "cosmos",
-      "nume": "Cosmos",
-      "tip": "Culoare",
-      "descriere": "Univers și culoare.",
-      "pret": 85,
-      "globuri": [
-        {
-          "nume": "Aurora",
-          "poza": "aurora.webp"
-        },
-        {
-          "nume": "Crater",
-          "poza": "crater.webp"
-        },
-        {
-          "nume": "Neptune",
-          "poza": "neptune.webp"
-        },
-        {
-          "nume": "Solar",
-          "poza": "solar.webp"
-        },
-        {
-          "nume": "Stardust",
-          "poza": "stardust.webp"
-        },
-        {
-          "nume": "Supernova",
-          "poza": "supernova.webp"
-        }
-      ]
-    },
-    {
-      "id": "geometric",
-      "nume": "Geometric",
-      "tip": "Alb & negru",
-      "descriere": "Minimalism în forme și linii.",
-      "pret": 90,
-      "globuri": [
-        {
-          "nume": "Triangles BL",
-          "poza": "triangles-bl.webp"
-        },
-        {
-          "nume": "Triangles WH",
-          "poza": "triangles-wh.webp"
-        },
-        {
-          "nume": "Circles",
-          "poza": "circles.webp"
-        },
-        {
-          "nume": "Rings",
-          "poza": "rings.webp"
-        },
-        {
-          "nume": "Echo",
-          "poza": "echo.webp"
-        },
-        {
-          "nume": "Chevron BL",
-          "poza": "chevron-bl.webp"
-        },
-        {
-          "nume": "Chevron WH",
-          "poza": "chevron-wh.webp"
+          "nume": "Orbit",
+          "poza": "orbit.webp"
         }
       ]
     },
@@ -135,10 +61,6 @@
           "poza": "fox.webp"
         },
         {
-          "nume": "Fox RD",
-          "poza": "fox-rd.webp"
-        },
-        {
           "nume": "Bear",
           "poza": "bear.webp"
         },
@@ -147,12 +69,8 @@
           "poza": "lion.webp"
         },
         {
-          "nume": "Wolf WH",
-          "poza": "wolf-wh.webp"
-        },
-        {
-          "nume": "Wolf RD",
-          "poza": "wolf-rd.webp"
+          "nume": "Wolf",
+          "poza": "wolf.webp"
         },
         {
           "nume": "Hypno Cat",
@@ -171,12 +89,35 @@
           "poza": "hen.webp"
         },
         {
-          "nume": "Puppy",
-          "poza": "puppy.webp"
+          "nume": "În curând"
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "nume": "Origin",
+      "tip": "Simboluri",
+      "descriere": "Simboluri, lumină și sens.",
+      "pret": 95,
+      "nota": "Opțional: personalizare cu nume",
+      "notaPret": "+15 lei",
+      "pretPersonalizareNume": 15,
+      "globuri": [
+        {
+          "nume": "Radiance",
+          "poza": "radiance.webp"
         },
         {
-          "nume": "Rudolph",
-          "poza": "rudolph.webp"
+          "nume": "Tree of Life",
+          "poza": "tree-of-life.webp"
+        },
+        {
+          "nume": "Mandala",
+          "poza": "mandala.webp"
+        },
+        {
+          "nume": "Sun",
+          "poza": "sun.webp"
         }
       ]
     },
@@ -188,12 +129,8 @@
       "pret": 85,
       "globuri": [
         {
-          "nume": "Village WH",
-          "poza": "village-wh.webp"
-        },
-        {
-          "nume": "Village BL",
-          "poza": "village-bl.webp"
+          "nume": "Village",
+          "poza": "village.webp"
         },
         {
           "nume": "Evergreen",
@@ -210,35 +147,74 @@
       ]
     },
     {
-      "id": "origin",
-      "nume": "Origin",
-      "tip": "Simboluri",
-      "descriere": "Simboluri, lumină și sens.",
-      "pret": 95,
+      "id": "memories",
+      "nume": "Memories",
+      "tip": "Personalizate",
+      "descriere": "Un glob, o poveste.",
+      "pret": 85,
+      "nota": "Inclus: textul personalizat este inclus în preț.",
+      "textPersonalizat": true,
       "globuri": [
         {
-          "nume": "Radiance",
-          "poza": "radiance.webp"
+          "nume": "Appreciation",
+          "poza": "appreciation.webp"
         },
         {
-          "nume": "Tree of Life",
-          "poza": "tree-of-life.webp"
+          "nume": "Greetings RO",
+          "poza": "greetings-ro.webp"
         },
         {
-          "nume": "Mandala",
-          "poza": "mandala.webp"
+          "nume": "Greetings HU",
+          "poza": "greetings-hu.webp"
         },
         {
-          "nume": "Sun WH",
-          "poza": "sun-wh.webp"
+          "nume": "Tata",
+          "poza": "tata.webp"
         },
         {
-          "nume": "Sun BL",
-          "poza": "sun-bl.webp"
+          "nume": "Mama",
+          "poza": "mama.webp"
         },
         {
-          "nume": "Metamorphosis",
-          "poza": "metamorphosis.webp"
+          "nume": "Dog Paws",
+          "poza": "dog-paws.webp"
+        },
+        {
+          "nume": "Cat Paws",
+          "poza": "cat-paws.webp"
+        },
+        {
+          "nume": "Mentor",
+          "poza": "mentor.webp"
+        },
+        {
+          "nume": "1st Christmas",
+          "poza": "1st-christmas.webp"
+        }
+      ]
+    },
+    {
+      "id": "geometric",
+      "nume": "Geometric",
+      "tip": "Alb & negru",
+      "descriere": "Minimalism în forme și linii.",
+      "pret": 90,
+      "globuri": [
+        {
+          "nume": "Triangles",
+          "poza": "triangles.webp"
+        },
+        {
+          "nume": "Circles",
+          "poza": "circles.webp"
+        },
+        {
+          "nume": "Lines WH",
+          "poza": "lines-wh.webp"
+        },
+        {
+          "nume": "Lines BL",
+          "poza": "lines-bl.webp"
         }
       ]
     },
@@ -288,61 +264,6 @@
         },
         {
           "nume": "În curând"
-        }
-      ]
-    },
-    {
-      "id": "memories",
-      "nume": "Memories",
-      "tip": "Personalizate",
-      "descriere": "Un glob, o poveste.",
-      "pret": 85,
-      "nota": "Inclus: textul personalizat este inclus în preț.",
-      "textPersonalizat": true,
-      "globuri": [
-        {
-          "nume": "Appreciation",
-          "poza": "appreciation.webp"
-        },
-        {
-          "nume": "Greetings RO",
-          "poza": "greetings-ro.webp"
-        },
-        {
-          "nume": "Greetings HU",
-          "poza": "greetings-hu.webp"
-        },
-        {
-          "nume": "Tata",
-          "poza": "tata.webp"
-        },
-        {
-          "nume": "Mama",
-          "poza": "mama.webp"
-        },
-        {
-          "nume": "Name WH",
-          "poza": "name-wh.webp"
-        },
-        {
-          "nume": "Name RD",
-          "poza": "name-rd.webp"
-        },
-        {
-          "nume": "Dog Paws",
-          "poza": "dog-paws.webp"
-        },
-        {
-          "nume": "Cat Paws",
-          "poza": "cat-paws.webp"
-        },
-        {
-          "nume": "Mentor",
-          "poza": "mentor.webp"
-        },
-        {
-          "nume": "1st Christmas",
-          "poza": "1st-christmas.webp"
         }
       ]
     }
